@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "milkcratez",
+  "kind": "effect",
+  "style": "utility",
+  "family": "Utility",
+  "tags": ["visualizer", "spectrum", "analyzer"],
+  "clap": ["audio-effect", "utility", "analyzer", "stereo"],
+  "vst3": "Fx|Analyzer"
+}

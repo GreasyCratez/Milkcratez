@@ -1,0 +1,28 @@
+{
+  "name": "Milkcratez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Mlkz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "MILKCRATEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Visual" },
+    { "parameter": 2, "label": "Preset" },
+    { "parameter": 5, "label": "Speed" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 9, "label": "Hue" },
+    { "parameter": 12, "label": "Mirror" },
+    { "parameter": 13, "label": "Look" }
+  ],
+  "file32": "VST/milkcratez-arm32.so",
+  "file64": "VST/milkcratez-arm64.so",
+  "description": "Music visuals for MPC. Browse five styles, from classic meters and liquid feedback to auroras, contour landscapes and a rotating iris. Load your own .milk folders, or play in full screen. Three taps return to the controls. Stereo audio passes through untouched.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
